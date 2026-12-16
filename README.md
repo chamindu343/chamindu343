@@ -1,70 +1,71 @@
 # 👋 Hello, I'm Chamindu Dilshan!
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F7A64A&center=true&vCenter=true&width=650&lines=ICT+Undergraduate;Aspiring+Software+Engineer;Web+Development+Enthusiast;Future+AI+Engineer](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=24\&pause=1000\&color=F7A64A\&center=true\&vCenter=true\&width=650\&lines=ICT+Undergraduate;Aspiring+Software+Engineer;Web+Development+Enthusiast;Future+AI+Engineer)" alt="Typing SVG" /> \</p>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F7A64A&center=true&vCenter=true&width=650&lines=ICT+Undergraduate;Aspiring+Software+Engineer;Web+Development+Enthusiast;Future+AI+Engineer)
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=chamindu343&label=Profile%20Views&color=orange&style=for-the-badge](https://komarev.com/ghpvc/?username=chamindu343\&label=Profile%20Views\&color=orange\&style=for-the-badge)" alt="Profile Views" /> \</p>
+![Profile Views](https://komarev.com/ghpvc/?username=chamindu343&label=Profile%20Views&color=orange&style=for-the-badge)
 
 ---
 
 ## 🚀 About Me
 
-🎓 I'm an **ICT Undergraduate** at the University of Vavuniya, Sri Lanka.
+🎓 ICT Undergraduate at **University of Vavuniya, Sri Lanka**.
 
-💻 Passionate about Software Engineering, Web Development, and Artificial Intelligence.
+💻 Interested in Software Engineering and Web Development.
 
-🌱 Currently learning and improving my programming and problem-solving skills.
+🤖 Passionate about Artificial Intelligence and new technologies.
 
-🎯 My goal is to become a skilled Software Engineer and AI Engineer.
+🌱 Always learning and improving my programming skills.
 
-⚡ I enjoy creating projects, exploring new technologies, and turning ideas into reality.
+🎯 Working towards becoming a Software Engineer.
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## 🛠️ Languages & Technologies
 
-### 💻 Programming Languages
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=java,c,cs,js](https://skillicons.dev/icons?i=java,c,cs,js)" /> \</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### 🌐 Web Development
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css](https://skillicons.dev/icons?i=html,css)" /> \</p>
-
-### 🔧 Tools & Technologies
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,visualstudio](https://skillicons.dev/icons?i=git,github,vscode,visualstudio)" /> \</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=chamindu343&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=chamindu343\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=chamindu343&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=chamindu343\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=chamindu343&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">   \<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=chamindu343&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=chamindu343\&theme=tokyonight\&hide_border=true)" /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=chamindu343&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=chamindu343&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 🎯 Current Goals
 
-- 📚 Improve my programming knowledge.
-- 🌐 Build modern and responsive websites.
-- 🤖 Explore Artificial Intelligence and Machine Learning.
-- 💼 Prepare for Software Engineering internship opportunities.
-- 🚀 Develop real-world software projects.
+- Improve my programming and problem-solving skills.
+- Build modern and responsive websites.
+- Explore Artificial Intelligence and Machine Learning.
+- Prepare for Software Engineering internships.
+- Develop real-world software projects.
 
 ---
 
 ## 🌐 Connect With Me
 
-\<p align="left">   \<a href="[https://github.com/chamindu343](https://github.com/chamindu343)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/chamindu-dilshan-168983369/](https://www.linkedin.com/in/chamindu-dilshan-168983369/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chamindu343)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chamindu-dilshan-168983369/)
 
 ---
 
-## 💡 Developer Quote
+## 💡 My Developer Quote
 
 > "Great things are built one line of code at a time."
 
-\<p align="center">
-&#x20; \<b>✨ Thanks for visiting my profile! Let's connect and build something amazing.\</b>
-\</p>
-
+⭐ Thanks for visiting my GitHub profile!
